@@ -1,0 +1,27 @@
+@startuml
+title Navegación del listado de empresas
+
+state "UI-03 Listado de empresas" as UI03
+state "UI-05 Alta de empresa" as UI05
+state "Importar CSV" as CSV
+state "Vista previa del CSV" as PREV
+state "UI-04 Detalle de empresa" as UI04
+
+UI03 --> UI03 : Buscar / filtrar /\nmarcar favorita
+UI03 --> UI04 : Seleccionar empresa
+
+UI03 --> UI05 : Alta manual\n[Administrador]
+UI05 --> UI05 : Guardar [datos incompletos o\nempresa ya existente] / mostrar error
+UI05 --> UI04 : Guardar [datos válidos]
+UI05 --> UI03 : Cancelar
+
+UI03 --> CSV : Importar CSV\n[Administrador]
+CSV --> CSV : Subir archivo [no es CSV]\n/ mostrar error
+CSV --> PREV : Subir archivo [CSV]
+PREV --> UI03 : Confirmar importación
+PREV --> CSV : Cancelar
+CSV --> UI03 : Cancelar
+
+note right of UI05 : Mientras se rellena el formulario\n se calcula en tiempo real la\n primera factura prorrateada
+note left of PREV : Se marcan las filas con errores\n y el administrador decide\n qué datos se quedan
+@enduml
