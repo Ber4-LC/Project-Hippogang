@@ -1,0 +1,25 @@
+@startuml
+title Navegación de facturación
+
+state "UI-06 Facturación" as UI06
+state "UI-07 Crear factura adicional" as UI07
+state "UI-08 Detalle de factura" as UI08
+state "Condonar deuda" as DCOND
+
+UI06 --> UI06 : Filtrar por cliente, fecha\no estado / descargar
+UI06 --> UI08 : Seleccionar factura
+UI08 --> UI06 : Volver
+UI08 --> UI08 : Pausar o reanudar\nrecordatorios
+
+UI08 --> DCOND : Condonar deuda\n[Superadministrador]
+DCOND --> DCOND : Confirmar [sin justificación]\n/ mostrar error
+DCOND --> UI08 : Confirmar / Cancelar
+
+UI06 --> UI07 : Crear factura adicional
+UI07 --> UI07 : Emitir [datos con errores]\n/ mostrar error
+UI07 --> UI08 : Enviar ahora
+UI07 --> UI06 : Enviar con el próximo\nciclo / Cancelar
+
+note right of DCOND : La factura queda como Condonada,\n que es distinto de Pagada
+note left of UI07 : También se abre desde\n el detalle de una empresa
+@enduml
