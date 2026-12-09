@@ -54,7 +54,7 @@ No es necesario disponer de una pantalla diferente para cada caso de uso, puesto
 
 Es importante anotar que el CU-03, correspondiente a la consulta de información mediante la API, no necesita una pantalla propia. De igual manera, los procesos automáticos no necesitan una pantalla desde la cual ejecutarse, aunque sus resultados sí podrán consultarse desde la aplicación (por ejemplo, en `UI-09` o en el historial de `UI-14`).
 
-## 3. Modelo de navegación
+
 
 ## 3. Modelo de navegación
 
