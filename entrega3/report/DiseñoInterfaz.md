@@ -88,7 +88,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** El usuario accede a la aplicación sin haber iniciado sesión o tras cerrar sesión / expirar por inactividad.
 - **Objetivo:** Autenticar al empleado y habilitarle las funcionalidades correspondientes a su rol.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [entrega3/prototipos/TurbineH Prototipo.html](TurbineH.html).
 
 <!--
 ![Inicio de sesión](capturas/UI-01.png)
