@@ -56,7 +56,51 @@ Es importante anotar que el CU-03, correspondiente a la consulta de información
 
 ## 3. Modelo de navegación
 
-[Insertar diagrama exportado y enlace a fuente PlantUML. Identificar pantallas, acciones y condiciones de transición. Incluir retornos, cancelaciones y errores relevantes.]
+## 3. Modelo de navegación
+
+Mediante el modelo de navegación representamos cómo se relacionan las pantallas de la aplicación y qué acciones tiene que hacer el usuario para pasar de una a otra. Para que se lea bien, lo hemos dividido en siete diagramas de estados: cada estado es una pantalla (UI-XX) o un diálogo, y en cada flecha se indica la acción del usuario y, entre corchetes, la condición o el rol necesario. También se recogen las cancelaciones y los errores más importantes.
+
+### 3.1 Navegación general
+
+![Navegación general](../sources/Navegacion%20General.png)
+
+Fuente PlantUML: [Navegacion General.pml](../sources/Navegacion%20General.pml)
+
+### 3.2 Listado de empresas
+
+![Navegación del listado de empresas](../sources/Navegacion%20del%20listado%20de%20empresas.png)
+
+Fuente PlantUML: [Navegación del listado de empresas](../sources/Navegaci%C3%B3n%20del%20listado%20de%20empresas)
+
+### 3.3 Detalle de empresa
+
+![Navegación del detalle de empresa](../sources/Navegaci%C3%B3n%20del%20detalle%20de%20empresa.png)
+
+Fuente PlantUML: [Navegación del detalle de empresa.pml](../sources/Navegaci%C3%B3n%20del%20detalle%20de%20empresa.pml)
+
+### 3.4 Facturación
+
+![Navegación de facturación](../sources/Navegaci%C3%B3n%20de%20facturaci%C3%B3n.png)
+
+Fuente PlantUML: [Navegación de facturación](../sources/Navegaci%C3%B3n%20de%20facturaci%C3%B3n)
+
+### 3.5 Pagos e incidencias
+
+![Navegación de pagos e incidencias](../sources/Navegaci%C3%B3n%20de%20pagos%20e%20incidencias.png)
+
+Fuente PlantUML: [Navegación de pagos e incidencias.pml](../sources/Navegaci%C3%B3n%20de%20pagos%20e%20incidencias.pml)
+
+### 3.6 Aprobaciones e informes
+
+![Navegación de aprobaciones e informes](../sources/Navegaci%C3%B3n%20de%20aprobaciones%20e%20informes.png)
+
+Fuente PlantUML: [Navegación de aprobaciones e informes.pml](../Navegaci%C3%B3n%20de%20aprobaciones%20e%20informes.pml)
+
+### 3.7 Administración del sistema
+
+![Navegación de administración del sistema](../sources/Navegaci%C3%B3ndeadministraci%C3%B3n.png)
+
+Fuente PlantUML: [Navegación de administración del sistema.pml](../sources/Navegaci%C3%B3n%20de%20administraci%C3%B3n%20del%20sistema.pml)
 
 ## 4. Especificación de pantallas
 
