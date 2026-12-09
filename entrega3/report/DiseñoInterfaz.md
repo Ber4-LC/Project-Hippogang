@@ -4,11 +4,7 @@
 
 ## 1. Contexto de uso
 
-TurbineH es una empresa que ofrece servicios de su inteligencia artificial "Brain" mediante suscripciones. Nuestra aplicación busca facilitar la gestión económica de la empresa a medida que aumenta su número de clientes.
-
-Por tanto, el objetivo de la interfaz gráfica es permitir a los empleados de TurbineH gestionar de forma cómoda y sencilla las empresas clientes, sus suscripciones, facturas, cobros e incidencias.
-
-Es importante considerar que nuestra aplicación está diseñada únicamente para el uso interno de TurbineH, por lo que las empresas clientes no tendrán acceso a esta.
+Nuestra aplicación busca facilitar la gestión económica de la empresa a medida que aumenta su número de clientes. El objetivo de la interfaz gráfica es permitir a los empleados de TurbineH gestionar de forma cómoda y sencilla las empresas clientes, sus suscripciones, facturas, cobros e incidencias. Es importante considerar que nuestra aplicación está diseñada únicamente para el uso interno de TurbineH, por lo que las empresas clientes no tendrán acceso a esta.
 
 Dentro de la aplicación distinguimos los siguientes actores:
 
@@ -60,24 +56,7 @@ Es importante anotar que el CU-03, correspondiente a la consulta de información
 
 ## 3. Modelo de navegación
 
-Mediante el modelo de navegación representamos cómo se relacionan las distintas pantallas de nuestra aplicación y qué acciones debe realizar el usuario para acceder a ellas, respetando siempre los permisos de cada rol y manteniendo una jerarquía de menús de máximo dos niveles (NFR-28).
-
-- **Acceso y salida:** Todos los usuarios entran por `UI-01` (Inicio de sesión). Tras autenticarse acceden a `UI-02` (Panel de control). Desde cualquier pantalla pueden cerrar sesión (volviendo a `UI-01`), o ser redirigidos automáticamente a `UI-01` tras 15 minutos de inactividad (NFR-17).
-- **Menú lateral permanente:**
-  - *Operativa diaria* (visible para todos los roles): `UI-02` Panel de control, `UI-03` Empresas clientes, `UI-06` Facturación, `UI-09` Pagos / Conciliación, `UI-10` Incidencias y `UI-12` Aprobaciones.
-  - *Gestión y supervisión* (visible solo para Administrador y Superadministrador): `UI-13` Informes financieros y `UI-14` Administración del sistema.
-- **Barra superior global:** Permite abrir `UI-11` (Notificaciones internas) desde cualquier vista; al pulsar sobre una notificación se navega directamente a la pantalla relacionada (`UI-09`, `UI-10` o `UI-12`).
-- **Subflujos principales:**
-  - Desde `UI-03` (Empresas clientes) se accede a `UI-04` (Ficha de empresa cliente) y, para roles con permiso, a `UI-05` (Alta de empresa).
-  - Desde `UI-02`, `UI-04` o `UI-06` se accede a `UI-07` (Detalle de factura) y a `UI-08` (Nueva factura adicional).
-  - Desde `UI-12` (Aprobaciones), el Superadministrador pulsa «Revisar» y navega a `UI-04` con el banner de validación de cambio de gran tamaño (CU-09).
-- **Control de acceso:** Si un usuario intenta acceder a una pantalla no permitida para su rol, el sistema muestra un aviso y lo redirige a `UI-02`.
-
-<!--
-![Diagrama de navegación](diagrama-navegacion.svg)
-
-[Fuente del diagrama de navegación](diagrama-navegacion.pu)
--->
+[Insertar diagrama exportado y enlace a fuente PlantUML. Identificar pantallas, acciones y condiciones de transición. Incluir retornos, cancelaciones y errores relevantes.]
 
 ## 4. Especificación de pantallas
 
