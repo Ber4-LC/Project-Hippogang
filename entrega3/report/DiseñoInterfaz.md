@@ -1,6 +1,6 @@
 # Diseño de la interfaz gráfica
 
-**Equipo:** Hippogang · **Versión:** 1.0
+**Equipo:** Hipos · **Versión:** 1.0
 
 ## 1. Contexto de uso
 
