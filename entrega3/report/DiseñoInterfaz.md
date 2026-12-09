@@ -28,10 +28,10 @@ Con el diseño de la interfaz buscamos que los empleados puedan realizar sus tar
 
 Para el diseño de las interfaces nos basamos en los siguientes documentos:
 
-- [Requisitos](../Requisitos.md).
-- [Especificación de los casos de uso](../casos-uso-especificación.md).
-- [Diagrama de clases](../diagrama-de-clases.pu).
-- [Diagramas de secuencia](../Diagramas%20de%20Secuencia/).
+- [Requisitos](../../doc/src/Requisitos.md).
+- [Especificación de los casos de uso](../../doc/src/casos-uso-especificaci%C3%B3n.md).
+- [Diagrama de clases](../../doc/src/diagrama-de-clases.pu).
+- [Diagramas de secuencia](../../doc/src/Diagramas%20de%20Secuencia/).
 
 ## 2. Catálogo de pantallas
 
@@ -41,20 +41,20 @@ No es necesario disponer de una pantalla diferente para cada caso de uso, puesto
 
 | ID    | Pantalla                   | Actor                                                    | Caso(s) de uso                                   | Objetivo                                                                                                      | Boceto                     |
 | ----- | -------------------------- | -------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| UI-01 | Inicio de sesión           | Empleado/Responsable, Administrador y Superadministrador | CU-01                                            | Permitir al empleado acceder a la aplicación con sus credenciales corporativas.                               | [Prototipo](TurbineH.html) |
-| UI-02 | Panel de control           | Usuarios autenticados                                    | CU-21, CU-19 (parcial), CU-14, CU-15, CU-16      | Consultar el estado económico, el progreso del objetivo, avisos, incidencias pendientes y facturas recientes. | [Prototipo](TurbineH.html) |
-| UI-03 | Empresas clientes          | Usuarios autenticados (según permisos)                   | CU-11, CU-04 (acceso), CU-05 (acceso)            | Consultar, buscar y filtrar el directorio de empresas clientes, favoritas y recientes.                        | [Prototipo](TurbineH.html) |
-| UI-04 | Ficha de empresa cliente   | Usuarios autenticados (según permisos)                   | CU-06, CU-07, CU-08, CU-09, CU-10, CU-11, CU-18, CU-22 | Gestionar datos fiscales, contactos, parámetros de facturación, promociones, plantilla de email, incidencias y baja. | [Prototipo](TurbineH.html) |
-| UI-05 | Alta de empresa            | Administrador y Superadministrador                       | CU-04, CU-05                                     | Dar de alta nuevas empresas manualmente (con prorrateo inicial) o importarlas desde un archivo CSV.           | [Prototipo](TurbineH.html) |
-| UI-06 | Facturación                | Usuarios autenticados (según permisos)                   | CU-13, CU-14, CU-15, CU-16                       | Consultar y filtrar el listado completo de facturas recurrentes y adicionales.                                | [Prototipo](TurbineH.html) |
-| UI-07 | Detalle de factura         | Usuarios autenticados (según permisos)                   | CU-13, CU-15, CU-16                              | Ver el desglose de una factura, descargar el PDF, pausar/reanudar recordatorios o condonar la deuda.          | [Prototipo](TurbineH.html) |
-| UI-08 | Nueva factura adicional    | Usuarios autenticados                                    | CU-12                                            | Crear y emitir una factura puntual al margen de la recurrencia o programarla para el mes próximo.             | [Prototipo](TurbineH.html) |
-| UI-09 | Pagos / Conciliación       | Usuarios autenticados (según permisos)                   | CU-20                                            | Consultar los pagos sincronizados desde la pasarela externa y revisar discrepancias o pagos sin identificar.  | [Prototipo](TurbineH.html) |
-| UI-10 | Incidencias                | Usuarios autenticados (según permisos)                   | CU-21, CU-22                                     | Consultar, filtrar, actualizar el estado y comentar incidencias con menciones y notas administrativas.        | [Prototipo](TurbineH.html) |
-| UI-11 | Notificaciones internas    | Usuarios autenticados                                    | CU-23                                            | Consultar avisos internos y menciones desde el panel desplegable de la barra superior y resolverlos.          | [Prototipo](TurbineH.html) |
-| UI-12 | Aprobaciones               | Usuarios autenticados (validación solo Superadmin)       | CU-09                                            | Consultar el estado de solicitudes de cambios de tarifa de gran tamaño y acceder a su revisión.               | [Prototipo](TurbineH.html) |
-| UI-13 | Informes financieros       | Administrador y Superadministrador                       | CU-24, CU-19, CU-17                              | Filtrar informes financieros con conversión de moneda, configurar objetivos de recaudación y cerrar periodos. | [Prototipo](TurbineH.html) |
-| UI-14 | Administración del sistema | Administrador (permisos) y Superadministrador (completo) | CU-02, CU-25, CU-26, CU-27, CU-28                | Gestionar permisos, historial y copias de seguridad, reversión de acciones, tabla de precios y salud técnica. | [Prototipo](TurbineH.html) |
+| UI-01 | Inicio de sesión           | Empleado/Responsable, Administrador y Superadministrador | CU-01                                            | Permitir al empleado acceder a la aplicación con sus credenciales corporativas.                               | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-02 | Panel de control           | Usuarios autenticados                                    | CU-21, CU-19 (parcial), CU-14, CU-15, CU-16      | Consultar el estado económico, el progreso del objetivo, avisos, incidencias pendientes y facturas recientes. | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-03 | Empresas clientes          | Usuarios autenticados (según permisos)                   | CU-11, CU-04 (acceso), CU-05 (acceso)            | Consultar, buscar y filtrar el directorio de empresas clientes, favoritas y recientes.                        | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-04 | Ficha de empresa cliente   | Usuarios autenticados (según permisos)                   | CU-06, CU-07, CU-08, CU-09, CU-10, CU-11, CU-18, CU-22 | Gestionar datos fiscales, contactos, parámetros de facturación, promociones, plantilla de email, incidencias y baja. | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-05 | Alta de empresa            | Administrador y Superadministrador                       | CU-04, CU-05                                     | Dar de alta nuevas empresas manualmente (con prorrateo inicial) o importarlas desde un archivo CSV.           | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-06 | Facturación                | Usuarios autenticados (según permisos)                   | CU-13, CU-14, CU-15, CU-16                       | Consultar y filtrar el listado completo de facturas recurrentes y adicionales.                                | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-07 | Detalle de factura         | Usuarios autenticados (según permisos)                   | CU-13, CU-15, CU-16                              | Ver el desglose de una factura, descargar el PDF, pausar/reanudar recordatorios o condonar la deuda.          | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-08 | Nueva factura adicional    | Usuarios autenticados                                    | CU-12                                            | Crear y emitir una factura puntual al margen de la recurrencia o programarla para el mes próximo.             | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-09 | Pagos / Conciliación       | Usuarios autenticados (según permisos)                   | CU-20                                            | Consultar los pagos sincronizados desde la pasarela externa y revisar discrepancias o pagos sin identificar.  | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-10 | Incidencias                | Usuarios autenticados (según permisos)                   | CU-21, CU-22                                     | Consultar, filtrar, actualizar el estado y comentar incidencias con menciones y notas administrativas.        | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-11 | Notificaciones internas    | Usuarios autenticados                                    | CU-23                                            | Consultar avisos internos y menciones desde el panel desplegable de la barra superior y resolverlos.          | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-12 | Aprobaciones               | Usuarios autenticados (validación solo Superadmin)       | CU-09                                            | Consultar el estado de solicitudes de cambios de tarifa de gran tamaño y acceder a su revisión.               | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-13 | Informes financieros       | Administrador y Superadministrador                       | CU-24, CU-19, CU-17                              | Filtrar informes financieros con conversión de moneda, configurar objetivos de recaudación y cerrar periodos. | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
+| UI-14 | Administración del sistema | Administrador (permisos) y Superadministrador (completo) | CU-02, CU-25, CU-26, CU-27, CU-28                | Gestionar permisos, historial y copias de seguridad, reversión de acciones, tabla de precios y salud técnica. | [Prototipo](../prototipos/TurbineH%20Prototipo.html) |
 
 Es importante anotar que el CU-03, correspondiente a la consulta de información mediante la API, no necesita una pantalla propia. De igual manera, los procesos automáticos no necesitan una pantalla desde la cual ejecutarse, aunque sus resultados sí podrán consultarse desde la aplicación (por ejemplo, en `UI-09` o en el historial de `UI-14`).
 
@@ -88,7 +88,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** El usuario accede a la aplicación sin haber iniciado sesión o tras cerrar sesión / expirar por inactividad.
 - **Objetivo:** Autenticar al empleado y habilitarle las funcionalidades correspondientes a su rol.
 
-**Boceto:** [entrega3/prototipos/TurbineH Prototipo.html](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 <!--
 ![Inicio de sesión](capturas/UI-01.png)
@@ -117,7 +117,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** El usuario ha iniciado sesión correctamente (`UI-01`) o pulsa «Panel de control» en el menú lateral.
 - **Objetivo:** Permitir al usuario consultar información general sobre el estado económico de la empresa, avisos, incidencias pendientes y facturas recientes.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 <!--
 ![Panel de control](capturas/UI-02.png)
@@ -145,7 +145,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Empresas clientes») o desde el botón de acceso rápido en `UI-02`.
 - **Objetivo:** Consultar, buscar y filtrar el directorio de empresas clientes.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz        | Datos mostrados/introducidos       | Acción o comportamiento                                 | Validación / feedback                                    |
 | --------------------------- | ---------------------------------- | ------------------------------------------------------- | -------------------------------------------------------- |
@@ -168,7 +168,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Al seleccionar una empresa en `UI-03`, desde enlaces en `UI-07`/`UI-10`, o pulsando «Revisar» en `UI-12`.
 - **Objetivo:** Centralizar la consulta y gestión completa de una empresa cliente.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz           | Datos mostrados/introducidos              | Acción o comportamiento                                           | Validación / feedback                                                   |
 | ------------------------------ | ----------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -195,7 +195,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde los botones «+ Registrar empresa» o «Importar CSV» en `UI-03`.
 - **Objetivo:** Registrar manualmente una empresa generando su factura inicial prorrateada, o importar múltiples clientes mediante CSV.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz      | Datos mostrados/introducidos                  | Acción o comportamiento                                       | Validación / feedback                                                |
 | ------------------------- | --------------------------------------------- | ------------------------------------------------------------- | -------------------------------------------------------------------- |
@@ -218,7 +218,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Facturación») o desde el KPI de impagadas en `UI-02`.
 - **Objetivo:** Consultar, filtrar y gestionar el listado completo de facturas recurrentes y adicionales.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz   | Datos mostrados/introducidos                     | Acción o comportamiento                                 | Validación / feedback                                      |
 | ---------------------- | ------------------------------------------------ | ------------------------------------------------------- | ---------------------------------------------------------- |
@@ -240,7 +240,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Al seleccionar una factura en `UI-02`, `UI-04`, `UI-06`, `UI-09`, `UI-13` o tras emitir una en `UI-08`.
 - **Objetivo:** Consultar el desglose y estado de una factura, descargar su PDF y ejecutar acciones de seguimiento o condonación.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz       | Datos mostrados/introducidos          | Acción o comportamiento                                      | Validación / feedback                                             |
 | -------------------------- | ------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------- |
@@ -262,7 +262,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde `UI-02`, `UI-04` (preseleccionando la empresa) o `UI-06`.
 - **Objetivo:** Emitir una factura puntual adicional o programarla para el siguiente ciclo mensual.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz        | Datos mostrados/introducidos       | Acción o comportamiento                                  | Validación / feedback                                           |
 | --------------------------- | ---------------------------------- | -------------------------------------------------------- | --------------------------------------------------------------- |
@@ -285,7 +285,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Pagos / Conciliación»), desde `UI-02` (Avisos) o desde `UI-11`.
 - **Objetivo:** Consultar el resultado de la sincronización automática con el sistema de pagos externo y detectar pagos con discrepancias.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz     | Datos mostrados/introducidos                        | Acción o comportamiento                              | Validación / feedback                                   |
 | ------------------------ | --------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------- |
@@ -305,7 +305,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Incidencias»), desde `UI-02`, `UI-04` o `UI-11`.
 - **Objetivo:** Hacer seguimiento de incidencias y comentarios, actualizar su estado y comunicarse internamente.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz       | Datos mostrados/introducidos                  | Acción o comportamiento                                   | Validación / feedback                                           |
 | -------------------------- | --------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------------- |
@@ -326,7 +326,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Panel desplegable accesible desde el icono de campana en la barra superior de cualquier pantalla.
 - **Objetivo:** Consultar avisos internos (menciones, rebotes, aprobaciones, pagos erróneos) y marcarlos como leídos o resueltos.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz   | Datos mostrados/introducidos             | Acción o comportamiento                                | Validación / feedback                                    |
 | ---------------------- | ---------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- |
@@ -346,7 +346,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Aprobaciones»), desde `UI-02` o desde `UI-11`.
 - **Objetivo:** Gestionar las solicitudes de cambios de facturación de gran tamaño (> 30 %).
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz  | Datos mostrados/introducidos                     | Acción o comportamiento                               | Validación / feedback                                     |
 | --------------------- | ------------------------------------------------ | ----------------------------------------------------- | --------------------------------------------------------- |
@@ -365,7 +365,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Informes financieros») o desde el enlace del objetivo en `UI-02`.
 - **Objetivo:** Obtener informes financieros filtrables con conversión de moneda, configurar objetivos de recaudación y cerrar periodos económicos.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz         | Datos mostrados/introducidos                     | Acción o comportamiento                                      | Validación / feedback                                                |
 | ---------------------------- | ------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------------------- |
@@ -387,7 +387,7 @@ Mediante el modelo de navegación representamos cómo se relacionan las distinta
 - **Acceso:** Desde el menú lateral («Administración»).
 - **Objetivo:** Centralizar la gestión de permisos, auditoría, copias de seguridad, tabla de precios y salud del sistema.
 
-**Boceto:** [Prototipo HTML](TurbineH.html).
+**Boceto:** [Prototipo HTML](../prototipos/TurbineH%20Prototipo.html).
 
 | Elemento de interfaz         | Datos mostrados/introducidos                    | Acción o comportamiento                                        | Validación / feedback                                                |
 | ---------------------------- | ----------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------- |
