@@ -477,11 +477,17 @@ Es importante considerar que estas operaciones pertenecen al diseño del sistema
 
 ## 7. Revisión del diseño
 
-Tras completar e inspeccionar el prototipo completo (`UI-01` a `UI-14`), se han resuelto las observaciones iniciales y verificado los puntos clave de coherencia:
+Durante la elaboración del diseño surgieron varias dificultades que obligaron a tomar decisiones sobre la organización de las pantallas y la navegación. No se trata de una evaluación con usuarios. Se recogen a continuación:
 
-- **Separación de estado de factura y pausa de recordatorios:** Se ha corregido el modelo visual de forma que pausar los recordatorios (CU-15) añade una etiqueta independiente («Avisos pausados») sin alterar el estado contable «Impagada» de la factura.
-- **Separación entre «Pagada» y «Condonada» (FR-03 / CU-16):** Las facturas condonadas se distinguen visualmente y quedan excluidas del cómputo de recaudación en `UI-02` y del bloque de ingresos cobrados en `UI-13`.
-- **Control de acceso por rol:** El prototipo permite alternar el rol desde la barra superior para verificar cómo se adaptan el menú lateral, el alcance de empresas visibles y las acciones sensibles (alta, baja, condonación, aprobaciones, cierre de periodo y administración).
-- **Limitaciones conocidas del prototipo:** El inicio de sesión, la descarga de PDFs, la exportación de paquetes y el envío de correos son simulados en memoria y se reinician al recargar la página.
+| ID | Problema detectado | Afecta a | Cambio realizado | Estado |
+| --- | --- | --- | --- | --- |
+| R-01 | Teníamos 28 casos de uso y hacer una pantalla para cada uno obligaba al usuario a navegar demasiado. | Todas las pantallas | Se agruparon las operaciones relacionadas en 14 pantallas, usando pestañas y ventanas emergentes. | Resuelto |
+| R-02 | Un único diagrama de navegación con todas las pantallas resultaba difícil de leer. | Sección 3 | Se dividió en siete diagramas: uno general y seis por módulos. | Resuelto |
+| R-03 | Las pantallas debían servir para tres roles con permisos distintos. | Todas las pantallas | Se mantuvieron pantallas comunes, mostrando u ocultando secciones y acciones según el rol. | Resuelto |
+| R-04 | El CU-15 describe la pausa como un estado de la factura, pero una factura pausada sigue estando impagada. | UI-02, UI-06, UI-07 | Se separaron ambos conceptos: la factura mantiene su estado y se añade la etiqueta «Avisos pausados». | Resuelto |
+| R-05 | La validación de cambios grandes necesitaba una bandeja de solicitudes (FR-47) y también el contexto de la empresa (CU-09). | UI-04, UI-12 | Se creó la bandeja en `UI-12` y la revisión se realiza en la ficha de la empresa (`UI-04`). | Resuelto |
+| R-06 | Las incidencias se crean desde una empresa, pero también hay que hacer seguimiento de todas ellas. | UI-04, UI-10 | La creación se hace en `UI-04` y el seguimiento en `UI-10`. | Resuelto |
+| R-07 | Las notificaciones debían poder consultarse sin abandonar la tarea en curso. | UI-11 | En lugar de una página aparte, se usó un panel desplegable en la barra superior. | Resuelto |
+| R-08 | La sincronización de pagos (CU-20) es automática y la realiza un sistema externo. | UI-09 | La pantalla se limita a mostrar los resultados y destacar los pagos que requieren revisión. | Resuelto |
 
-Por el momento no se ha realizado una evaluación formal del diseño con usuarios finales.
+**Limitaciones conocidas del prototipo:** los datos se guardan solo en memoria y se reinician al recargar la página; el inicio de sesión, la descarga de PDF, la exportación de paquetes y el envío de correos son simulados.
