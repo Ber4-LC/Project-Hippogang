@@ -59,7 +59,7 @@ También mejora la capacidad de prueba, ya que puede sustituirse StripeAdapter p
 
 
 ### PD-03 - Observer
-**Contexto y trazabilidad:** FacturaManager, PagoManager, EmpresaManager, MensajeManager, NotificacionManager, AuditoriaManager, CU-20, CU-22 
+**Contexto y trazabilidad:** FacturaManager, PagoManager, EmpresaManager, MensajeManager, NotificacionManager, AuditoriaManager, CU-04, CU-20, CU-22 
 
 **Problema de diseño:** 
 En el diseño anterior, los Managers que realizan una operación pueden necesitar llamar directamente a otros Managers para provocar todas sus consecuencias.
