@@ -56,6 +56,7 @@ Como inconveniente, Singleton introduce un acceso global a la instancia y genera
 También mejora la capacidad de prueba, ya que puede sustituirse StripeAdapter por una implementación simulada de ServicioPagos. Un cambio futuro que facilita es si se cambia el proveedor solo habría que crear una nueva clase Adapter sin modificar la lógica de negocio interna.
 
 **Integración:** [Diagrama de clases actualizado](../entrega2_updated/diagrama_clases.pdf)
+[Diagrama  CU-20 actualizado](../entrega2_updated/CU-20.png)
 
 
 ### PD-03 - Observer
@@ -84,7 +85,9 @@ Por ejemplo, si en el futuro se quisiera registrar métricas cada vez que se con
 **Consecuencias:** La principal ventaja del patrón es la reducción del acoplamiento entre las clases que realizan operaciones de negocio y las clases que reaccionan ante ellas. PagoManager y FacturaManager dejan de necesitar referencias directas a todos los componentes que ejecutan acciones secundarias. Si más adelante se añade otro efecto secundario al crear una factura, no hace falta tocar el código de FacturaManager.
 
 **Integración:** [Diagrama de clases actualizado](../entrega2_updated/diagrama_clases.pdf)
-
+[Diagrama  CU-04 actualizado](../entrega2_updated/CU-04.png)
+[Diagrama  CU-20 actualizado](../entrega2_updated/CU-20.png)
+[Diagrama  CU-22 actualizado](../entrega2_updated/CU-22.png)
 
 
 ### PD-04 - Command
@@ -112,6 +115,8 @@ De esta forma AuditoriaManager no necesita conocer cómo se revierte específica
 **Consecuencias:** Facilita añadir nuevas operaciones, aunque requiere más clases y distinguir cuáles son reversibles. Un cambio futuro es simplemente añadir una nueva operación reversible, solo definimos su Command sin tocar AuditoriaManager.
 
 **Integración:** [Diagrama de clases actualizado](../entrega2_updated/diagrama_clases.pdf)
+[Diagrama  CU-26 actualizado](../entrega2_updated/CU-28.png)
+[Diagrama  CU-26 actualizado](../entrega2_updated/CU-28.png)
 
 ## 3. Evolución del diseño
 | Artefacto anterior | Cambio | Motivo / patrón | Versión o enlace actualizado |
