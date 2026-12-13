@@ -128,4 +128,5 @@ De esta forma AuditoriaManager no necesita conocer cómo se revierte específica
 | CU-22 | Notificaciones y auditoría mediante eventos | PD-03 Observer | [CU-22 actualizado](../entrega2_updated/CU-22.png) |
 | CU-26 | Cambio de precios encapsulado como comando | PD-04 Command | [CU-26 actualizado](../entrega2_updated/CU-26.png) |
 | CU-28 | Reversión de acciones mediante comandos | PD-04 Command | [CU-28 actualizado](../entrega2_updated/CU-28.png) |
+| Explicación del diagrama de clases | Editada la documentación para reflejar los cambios | PD-01, PD-02, PD-03, PD-04 | [Documentación de clases actualizada](../entrega2_updated/Explicacion-diagrama-clases-actualizada.pdf) |
 
