@@ -22,7 +22,7 @@
 |---|---|---|
 | Singleton | ConfiguracionSistema | 	Mantener la única configuración global de la aplicación |
 
-**Estructura:** [Diagrama](../diagramas/PD01.png)
+**Estructura:** [Diagrama](../diagrams/PD01.png)
 
 **Comportamiento:** Cuando una parte del sistema necesita consultar o modificar la configuración global, solicita ConfiguracionSistema.getInstancia(). Si todavía no existe una instancia se crea; en las siguientes llamadas se devuelve esa misma instancia. Por tanto, todos los componentes acceden a los mismos valores de configuración.
 Por ejemplo, durante la revisión anual de precios, el sistema obtiene la única ConfiguracionSistema, consulta su TablaPrecios y utiliza esos valores para determinar los importes correspondientes.
@@ -48,7 +48,7 @@ Como inconveniente, Singleton introduce un acceso global a la instancia y genera
 | Adapter        | StripeAdapter            | Traduce entre la API de Stripe y lo que espera el sistema                              |
 | Adaptado               | API de Stripe                         | Proveedor externo que envía los datos de los pagos                                                                                       |
 
-**Estructura:** [Diagrama](../diagramas/PD02.png)
+**Estructura:** [Diagrama](../diagrams/PD02.png)
 
 **Comportamiento:** Cuando PagoManager.sincronizarPagos() necesita consultar nuevos pagos, llama a ServicioPagos.obtenerPagos() sin saber qué proveedor concreto se está utilizando. StripeAdapter realiza la petición correspondiente a Stripe, recibe los datos del proveedor y los transforma al modelo usado internamente. 
 
@@ -78,7 +78,7 @@ Por ejemplo, si en el futuro se quisiera registrar métricas cada vez que se con
 | Productor de eventos                         | EmpresaManager, FacturaManager, PagoManager, EmpresaCliente, Comentario                                                                                   | Publicar eventos                                                                                                                                                            |
 | Evento                                             | EventoSistema                                                                                                                              | Representar el hecho ocurrido y transportar la información necesaria.                                                                                                                                                                            |
 
-**Estructura:** [Diagrama](../diagramas/PD03.png)
+**Estructura:** [Diagrama](../diagrams/PD03.png)
 
 **Comportamiento:** Por ejemplo, EmpresaManager crea una empresa y publica el evento EMPRESA_CREADA. Gestor Eventos lo comunica a todos los observadores registrados. AuditoriaManager registra la acción y Factura manager crea la factura prorrateada y publica el evento FACTURA_CREADA. Gestor eventos lo comunica a todos los observadores registrados. MensajeManager genera el mensaje correspondiente y AuditoriaManager registra la acción.
 
@@ -105,7 +105,7 @@ Por ejemplo, si en el futuro se quisiera registrar métricas cada vez que se con
 | Invocador                          | AuditoriaManager                                                                   | Llama el deshacer() de ese comando al revertirlo                                                                                                   |
 | Registro                                   | RegistroAccion                                                                                   | Mantiene la información de la operación para el historial                                                                                                                                                   |
 
-**Estructura:** [Diagrama](../diagramas/PD04.png)
+**Estructura:** [Diagrama](../diagrams/PD04.png)
 
 **Comportamiento:** Cuando se ejecuta una operación reversible, esta se representa mediante un AccionCommand.
 Por ejemplo, un cambio en la tabla de precios puede realizarse mediante CambiarPrecioCommand. El comando conserva la información necesaria para ejecutar el cambio y, si está permitido, restaurar posteriormente el valor anterior.
