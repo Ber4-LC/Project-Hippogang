@@ -1,0 +1,36 @@
+@startuml
+title CU-22 Crear incidencias y comentarios
+hide footbox
+actor Responsable
+participant EmpresaCliente << (C,#ADD1B2) >>
+participant Incidencia << (C,#ADD1B2) >>
+participant Comentario << (C,#ADD1B2) >>
+participant GestorEventos << (C,#ADD1B2) >>
+participant NotificacionManager << (C,#ADD1B2) >>
+participant AuditoriaManager << (C,#ADD1B2) >>
+participant RegistroAccion << (C,#ADD1B2) >>
+
+alt abre una incidencia
+    Responsable -> EmpresaCliente : agregarIncidencia(autor, responsable, contenido, prioridad)
+    EmpresaCliente -> Incidencia : crear incidencia en estado ABIERTA
+    EmpresaCliente -> GestorEventos : publicar(INCIDENCIA_CREADA)
+    GestorEventos -> NotificacionManager : actualizar(evento)
+    NotificacionManager -> NotificacionManager : crearNotificacion(responsable, mensaje)
+    GestorEventos -> AuditoriaManager : actualizar(evento)
+    AuditoriaManager -> RegistroAccion : registrar acción
+else añade un comentario
+    Responsable -> EmpresaCliente : agregarComentario(usuario, contenido)
+    EmpresaCliente -> Comentario : crear comentario
+    Comentario -> Comentario : obtenerMencionados()
+    Comentario -> GestorEventos : publicar(COMENTARIO_CREADO)
+    GestorEventos -> AuditoriaManager : actualizar(evento)
+    AuditoriaManager -> RegistroAccion : registrar acción
+
+    opt hay usuarios mencionados
+        Comentario -> GestorEventos : publicar(USUARIO_MENCIONADO)
+        GestorEventos -> NotificacionManager : actualizar(evento)
+        NotificacionManager -> NotificacionManager : crearNotificacion(destinatario, mensaje)
+    end
+end
+EmpresaCliente --> Responsable : incidencia o comentario registrado
+@enduml

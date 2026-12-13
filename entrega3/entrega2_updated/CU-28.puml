@@ -1,0 +1,29 @@
+@startuml
+title CU-28 Revertir acciones previas
+hide footbox
+actor Superadministrador
+participant AuditoriaManager << (C,#ADD1B2) >>
+participant RegistroAccion << (C,#ADD1B2) >>
+participant "comando : AccionCommand" as AccionCommand << (C,#ADD1B2) >>
+participant "Objeto afectado\n(ej. ConfiguracionSistema)" as Receptor << (C,#ADD1B2) >>
+
+Superadministrador -> AuditoriaManager : filtrarHistorial(fechaInicio, fechaFin, usuario)
+AuditoriaManager --> Superadministrador : historial de cambios
+Superadministrador -> AuditoriaManager : revertirAccion(registro)
+AuditoriaManager -> RegistroAccion : comprobar si es reversible
+
+alt no reversible por motivos legales
+    RegistroAccion --> AuditoriaManager : no reversible
+    AuditoriaManager --> Superadministrador : error de reversión
+else reversible
+    RegistroAccion --> AuditoriaManager : reversible
+    AuditoriaManager -> RegistroAccion : obtenerComandoAsociado()
+    RegistroAccion --> AuditoriaManager : comando : AccionCommand
+    AuditoriaManager -> AccionCommand : deshacer()
+    AccionCommand -> Receptor : restaurarEstadoAnterior()
+    Receptor --> AccionCommand : estado restaurado
+    AccionCommand --> AuditoriaManager : reversión completada
+    AuditoriaManager -> RegistroAccion : registrar reversión
+    AuditoriaManager --> Superadministrador : acción revertida
+end
+@enduml

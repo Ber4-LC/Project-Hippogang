@@ -1,0 +1,41 @@
+@startuml
+title CU-20 Sincronizar estado de pagos y confirmar cobro
+hide footbox
+actor "Sistema de pagos\n(Stripe)" as Stripe
+participant PagoManager << (C,#ADD1B2) >>
+participant "servicioPagos : ServicioPagos\n(StripeAdapter)" as ServicioPagos << (C,#ADD1B2) >>
+participant Pago << (C,#ADD1B2) >>
+participant Factura << (C,#ADD1B2) >>
+participant GestorEventos << (C,#ADD1B2) >>
+participant MensajeManager << (C,#ADD1B2) >>
+participant Mensaje << (C,#ADD1B2) >>
+participant NotificacionManager << (C,#ADD1B2) >>
+participant AuditoriaManager << (C,#ADD1B2) >>
+participant RegistroAccion << (C,#ADD1B2) >>
+
+Stripe -> PagoManager : sincronizarPagos()
+PagoManager -> ServicioPagos : obtenerPagos()
+ServicioPagos -> Stripe : consultar pagos pendientes
+Stripe --> ServicioPagos : datos de pagos de Stripe
+ServicioPagos --> PagoManager : List<Pago>
+
+loop por cada pago recibido
+    PagoManager -> Pago : registrarPago(importe, referencia, origen)
+    PagoManager -> PagoManager : validarPago(pago)
+
+    alt pago válido y factura identificada
+        PagoManager -> Factura : actualizar estado a PAGADA
+        PagoManager -> GestorEventos : publicar(PAGO_CONFIRMADO)
+        GestorEventos -> MensajeManager : actualizar(evento)
+        MensajeManager -> Mensaje : crear y enviar confirmación de pago
+        GestorEventos -> AuditoriaManager : actualizar(evento)
+        AuditoriaManager -> RegistroAccion : registrar proceso automático
+    else pago inválido o requiere conciliación
+        PagoManager -> GestorEventos : publicar(PAGO_REQUIERE_CONCILIACION)
+        GestorEventos -> NotificacionManager : actualizar(evento)
+        NotificacionManager -> NotificacionManager : crearNotificacion(responsable, mensaje)
+        GestorEventos -> AuditoriaManager : actualizar(evento)
+        AuditoriaManager -> RegistroAccion : registrar proceso automático
+    end
+end
+@enduml

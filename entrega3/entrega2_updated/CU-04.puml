@@ -1,0 +1,46 @@
+@startuml
+title CU-04 Registrar empresa cliente
+hide footbox
+actor Administrador
+participant EmpresaManager << (C,#ADD1B2) >>
+participant EmpresaCliente << (C,#ADD1B2) >>
+participant Contacto << (C,#ADD1B2) >>
+participant Suscripcion << (C,#ADD1B2) >>
+participant GestorEventos << (C,#ADD1B2) >>
+participant FacturaManager << (C,#ADD1B2) >>
+participant Factura << (C,#ADD1B2) >>
+participant MensajeManager << (C,#ADD1B2) >>
+participant Mensaje << (C,#ADD1B2) >>
+participant AuditoriaManager << (C,#ADD1B2) >>
+participant RegistroAccion << (C,#ADD1B2) >>
+
+Administrador -> EmpresaCliente : crear la empresa con los datos introducidos
+EmpresaCliente -> Contacto : crear los contactos de la empresa
+Administrador -> EmpresaManager : registrarEmpresa(empresa)
+EmpresaManager -> EmpresaCliente : datosFiscalesCompletos()
+EmpresaManager -> EmpresaManager : buscarDuplicados(empresa)
+
+alt datos incompletos o empresa ya activa
+    EmpresaManager --> Administrador : Error: no se puede registrar la empresa
+else empresa existente dada de baja
+    EmpresaManager -> EmpresaManager : reactivarEmpresa(empresa)
+    EmpresaManager -> EmpresaCliente : reactivar()
+    EmpresaManager -> GestorEventos : publicar(EMPRESA_REACTIVADA)
+    GestorEventos -> AuditoriaManager : actualizar(evento)
+    AuditoriaManager -> RegistroAccion : crear registro de reactivación
+    EmpresaManager --> Administrador : Empresa reactivada correctamente
+else empresa nueva
+    EmpresaManager -> Suscripcion : crear la suscripción
+    EmpresaManager -> GestorEventos : publicar(EMPRESA_CREADA)
+    GestorEventos -> AuditoriaManager : actualizar(evento)
+    AuditoriaManager -> RegistroAccion : crear registro de alta
+    GestorEventos -> FacturaManager : actualizar(EMPRESA_CREADA)
+    FacturaManager -> Factura : crearFacturaInicialProrrateada(empresa, suscripcion, fechaAlta)
+    FacturaManager -> GestorEventos : publicar(FACTURA_CREADA)
+    GestorEventos -> MensajeManager : actualizar(evento)
+    MensajeManager -> Mensaje : crear y enviar mensaje de factura
+    GestorEventos -> AuditoriaManager : actualizar(evento)
+    AuditoriaManager -> RegistroAccion : crear registro de factura
+    EmpresaManager --> Administrador : Empresa registrada correctamente
+end
+@enduml

@@ -1,0 +1,34 @@
+@startuml
+title CU-26 Edición de la tabla de precios recurrentes
+hide footbox
+actor Superadministrador
+participant AuditoriaManager << (C,#ADD1B2) >>
+participant CambiarPrecioCommand << (C,#ADD1B2) >>
+participant ConfiguracionSistema << (C,#ADD1B2) >>
+participant TablaPrecios << (C,#ADD1B2) >>
+participant RegistroAccion << (C,#ADD1B2) >>
+participant MensajeManager << (C,#ADD1B2) >>
+participant Mensaje << (C,#ADD1B2) >>
+
+Superadministrador -> AuditoriaManager : ejecutarComando(cambioPrecios)
+AuditoriaManager -> CambiarPrecioCommand : crear(configuracion, nuevosRangos)
+AuditoriaManager -> CambiarPrecioCommand : ejecutar()
+CambiarPrecioCommand -> ConfiguracionSistema : obtenerTablaPreciosActual()
+ConfiguracionSistema --> CambiarPrecioCommand : estado anterior
+CambiarPrecioCommand -> TablaPrecios : validarRangos(nuevosRangos)
+
+alt solapamiento o error de formato
+    TablaPrecios --> CambiarPrecioCommand : validación incorrecta
+    CambiarPrecioCommand --> AuditoriaManager : cambios rechazados
+    AuditoriaManager --> Superadministrador : cambios rechazados
+else rangos válidos
+    TablaPrecios --> CambiarPrecioCommand : validación correcta
+    CambiarPrecioCommand -> ConfiguracionSistema : editarTablaDePrecios(nuevosRangos)
+    ConfiguracionSistema -> TablaPrecios : guardar tabla de precios
+    CambiarPrecioCommand --> AuditoriaManager : ejecución completada
+    AuditoriaManager -> RegistroAccion : registrar acción reversible y comando asociado
+    ConfiguracionSistema -> MensajeManager : crearMensaje(AVISO_CAMBIO_PRECIOS)
+    MensajeManager -> Mensaje : enviarMensaje()
+    AuditoriaManager --> Superadministrador : tabla de precios actualizada
+end
+@enduml
