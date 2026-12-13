@@ -30,7 +30,7 @@ Por ejemplo, durante la revisión anual de precios, el sistema obtiene la única
 **Consecuencias:** La principal ventaja es garantizar que todos los componentes utilizan una única configuración global y evitar estados contradictorios dentro de la aplicación. Además, se proporciona un punto de acceso conocido para consultar o modificar esta configuración.
 Como inconveniente, Singleton introduce un acceso global a la instancia y genera dependencia respecto a ConfiguracionSistema. Por ello se ha limitado su utilización a esta clase, donde la unicidad sí representa una propiedad real del dominio, en lugar de aplicarlo de forma generalizada a todos los Managers.
 
-**Integración:** [Enlaces a modelos globales actualizados y cambios respecto a Entrega 2.]
+**Integración:** [Diagrama de clases actualizado](entrega2_updated/diagrama-clases.pdf)
 
 
 ### PD-02 - Adapter para el servicio de pagos
