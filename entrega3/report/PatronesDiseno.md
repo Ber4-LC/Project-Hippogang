@@ -115,8 +115,8 @@ De esta forma AuditoriaManager no necesita conocer cómo se revierte específica
 **Consecuencias:** Facilita añadir nuevas operaciones, aunque requiere más clases y distinguir cuáles son reversibles. Un cambio futuro es simplemente añadir una nueva operación reversible, solo definimos su Command sin tocar AuditoriaManager.
 
 **Integración:** [Diagrama de clases actualizado](../entrega2_updated/diagrama_clases.pdf)
-[Diagrama  CU-26 actualizado](../entrega2_updated/CU-28.png)
-[Diagrama  CU-26 actualizado](../entrega2_updated/CU-28.png)
+[Diagrama  CU-26 actualizado](../entrega2_updated/CU-26.png)
+[Diagrama  CU-28 actualizado](../entrega2_updated/CU-28.png)
 
 ## 3. Evolución del diseño
 | Artefacto anterior | Cambio | Motivo / patrón | Versión o enlace actualizado |
