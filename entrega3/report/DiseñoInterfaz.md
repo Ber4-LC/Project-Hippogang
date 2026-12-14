@@ -94,7 +94,7 @@ Fuente PlantUML: [Navegación de pagos e incidencias.pml](../sources/Navegaci%C3
 
 ![Navegación de aprobaciones e informes](../sources/Navegaci%C3%B3n%20de%20aprobaciones%20e%20informes.png)
 
-Fuente PlantUML: [Navegación de aprobaciones e informes.pml](../Navegaci%C3%B3n%20de%20aprobaciones%20e%20informes.pml)
+Fuente PlantUML: [Navegación de aprobaciones e informes.pml](../sources/Navegaci%C3%B3n%20de%20aprobaciones%20e%20informes.pml)
 
 ### 3.7 Administración del sistema
 
