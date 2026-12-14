@@ -124,3 +124,14 @@
  Esta vez trabjamos utilizando el sistema de Issues de github, lo cual aumentó muchísimo al productividad al definir exactamente que tareas debían ser realizadas y asignarlas a una persona en específico.
  El trabajo fue mucho mas fluido que la primera entrega y la organización fue muy buena.
     
+### Sprint 3
+
+- **Fecha de inicio:** 27/11/26
+- **Fecha de finalización:** 14/12/26
+- **Objetivo del Sprint:** Completar la tercera entrega: diseño de la interfaz gráfica, aplicación de patrones de diseño con la actualización de los artefactos de la segunda entrega, manual de usuario e informe Scrum.
+- **Tareas planificadas:**
+  - Diseñar el catálogo de pantallas (UI-01 a UI-14) y su especificación (DisenoInterfaz.md).
+  - Seleccionar y documentar los patrones de diseño con sus diagramas.
+  - Documentar el modelo físico Entidad-Relación.
+  - Redactar el manual de usuario.
+  - Redactar el informe Scrum y comprobar los enlaces de la entrega.
