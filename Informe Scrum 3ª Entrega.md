@@ -6,7 +6,7 @@
 | Emilio Calvo Fernández | Miembro |
 | Benjamín Lavinge Arbarello | Miembro | 
 | Ricardo Iribarnegaray Barrenechea | Miembro | 
-| Juan Pérez Rodriíguez | Miembro | 
+| Juan Pérez Rodríguez | Miembro | 
 | Miguel Moreno García | Miembro |
 
 
