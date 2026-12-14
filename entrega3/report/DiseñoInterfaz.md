@@ -24,10 +24,10 @@ Con el diseño de la interfaz buscamos que los empleados puedan realizar sus tar
 
 Para el diseño de las interfaces nos basamos en los siguientes documentos:
 
-- [Requisitos](../../doc/src/Requisitos.md).
-- [Especificación de los casos de uso](../../doc/src/casos-uso-especificaci%C3%B3n.md).
-- [Diagrama de clases](../../doc/src/diagrama-de-clases.pu).
-- [Diagramas de secuencia](../../doc/src/Diagramas%20de%20Secuencia/).
+- [Requisitos](../entrega2_updated/Requisitos.pdf).
+- [Especificación de los casos de uso](../entrega2_updated/casos-de-uso-especificacion.pdf).
+- [Diagrama de clases](../entrega2_updated/diagrama_clases.pdf)
+- [Diagramas de secuencia](../entrega2_updated/Diagramas_de_secuencia.pdf)
 
 ## 2. Catálogo de pantallas
 
