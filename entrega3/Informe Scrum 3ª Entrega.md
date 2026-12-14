@@ -22,6 +22,9 @@
   - Redactar el manual de usuario.
   - Redactar el informe Scrum y comprobar los enlaces de la entrega.
 
+#### Tablero de organización
+![Tablero](sources/Tablero.png)
+
 **Reuniones realizadas:**
 #### Reunión 4/12/26
   - **Reunión Scrum (Repartición de tareas):**
